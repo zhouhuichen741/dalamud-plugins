@@ -153,7 +153,7 @@
         "DownloadLinkInstall": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/WaymarkPresetPlugin/WaymarkPresetPlugin.zip",
         "DownloadLinkUpdate": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/WaymarkPresetPlugin/WaymarkPresetPlugin.zip"
         },
-		{
+        {
         "Author": "goat, Maple",
         "Name": "Ultrawide Cutscenes Reborn",
         "Punchline": "在宽屏显示器上移除过场动画中的黑边.",
