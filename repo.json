@@ -18,7 +18,7 @@
         "DownloadLinkTesting": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/HaselTweaks/HaselTweaks.zip",
         "DownloadLinkUpdate": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/HaselTweaks/HaselTweaks.zip"
         },
-		{
+        {
         "Author": "tynia",
         "Name": "Key King",
         "Punchline": "自动完成打字小游戏",
@@ -35,28 +35,28 @@
         "DownloadLinkInstall": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/KeyKing/KeyKing.zip",
         "DownloadLinkTesting": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/KeyKing/KeyKing.zip",
         "DownloadLinkUpdate": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/KeyKing/KeyKing.zip"
-		},
-		{
-		"Author": "NightmareXIV",
-		"Name": "Lifestream",
-		"InternalName": "Lifestream",
-		"AssemblyVersion": "2.6.0.14",
-		"Description": "- 一键传送至其他服务器或都市传送网目的地\n- 点击地图上的城内以太之晶即可传送",
-		"ApplicableVersion": "any",
-		"RepoUrl": "https://github.com/NightmareXIV/Lifestream",
-		"DalamudApiLevel": 15,
-		"LoadRequiredState": 0,
-		"LoadSync": false,
-		"CanUnloadAsync": false,
-		"LoadPriority": 0,
-		"IconUrl": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/Lifestream/icon.png",
-		"Punchline": "快捷使用都市传送网与跨界传送。",
-		"AcceptsFeedback": false,
+        },
+        {
+        "Author": "NightmareXIV",
+        "Name": "Lifestream",
+        "InternalName": "Lifestream",
+        "AssemblyVersion": "2.6.0.14",
+        "Description": "- 一键传送至其他服务器或都市传送网目的地\n- 点击地图上的城内以太之晶即可传送",
+        "ApplicableVersion": "any",
+        "RepoUrl": "https://github.com/NightmareXIV/Lifestream",
+        "DalamudApiLevel": 15,
+        "LoadRequiredState": 0,
+        "LoadSync": false,
+        "CanUnloadAsync": false,
+        "LoadPriority": 0,
+        "IconUrl": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/Lifestream/icon.png",
+        "Punchline": "快捷使用都市传送网与跨界传送。",
+        "AcceptsFeedback": false,
         "DownloadLinkInstall": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/Lifestream/Lifestream.zip",
         "DownloadLinkTesting": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/Lifestream/Lifestream.zip",
         "DownloadLinkUpdate": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/Lifestream/Lifestream.zip"
-		},
-		{
+        },
+        {
         "Author": "Kouzukii",
         "Name": "Price Insight CN",
         "InternalName": "PriceInsight-CN",
@@ -86,8 +86,8 @@
         "DownloadLinkInstall": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/PriceInsight-CN/PriceInsight-CN.zip",
         "DownloadLinkTesting": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/PriceInsight-CN/PriceInsight-CN.zip",
         "DownloadLinkUpdate": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/PriceInsight-CN/PriceInsight-CN.zip"
-		},
-		{
+        },
+        {
         "Author": "Tynia",
         "Name": "Tynia PVP Radar",
         "InternalName": "TyniaPVPRadar",
