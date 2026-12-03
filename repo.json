@@ -123,7 +123,7 @@
         ],
         "InternalName": "PandorasBox",
         "RepoUrl": "https://github.com/PunishXIV/PandorasBox",
-        "AssemblyVersion": "1.6.4.19",
+        "AssemblyVersion": "1.6.4.20",
         "ApplicableVersion": "any",
         "DalamudApiLevel": 15,
         "Changelog": "更新：跨界传送大区分页 - 开启后跨界传送将显示大区分页，重新显示陆行鸟、莫古力、猫小胖、豆豆柴四个大区",
