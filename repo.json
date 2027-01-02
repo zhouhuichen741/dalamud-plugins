@@ -123,10 +123,10 @@
         ],
         "InternalName": "PandorasBox",
         "RepoUrl": "https://github.com/PunishXIV/PandorasBox",
-        "AssemblyVersion": "1.6.4.22",
+        "AssemblyVersion": "1.7.0.12",
         "ApplicableVersion": "any",
         "DalamudApiLevel": 15,
-        "Changelog": "更新：跨界传送大区分页 - 开启后跨界传送将显示大区分页，重新显示陆行鸟、莫古力、猫小胖、豆豆柴四个大区",
+        "Changelog": "- 同步上游 1.7：全新界面、完整多语言（简/繁）、新增功能与指令化重构。\n- 保留国服专属功能：登录自动选服、跨界传送大区分页、解除肖像保存限制、自定义屏蔽词、国服辍学、套装幻影化收集助手。",
         "IconUrl": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/PandorasBox/icon.png",
         "DownloadLinkInstall": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/PandorasBox/PandorasBox.zip",
         "DownloadLinkUpdate": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/PandorasBox/PandorasBox.zip"
